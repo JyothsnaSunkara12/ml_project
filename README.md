@@ -52,22 +52,6 @@ This project predicts the risk of Coronary Heart Disease (CHD) using different m
 - Pandas
 - Matplotlib
 - Scikit-learn
-📁 Project Structure
-
-Machine-Learning-Classification-Models/
-│
-├── Classification_Models.ipynb
-├── framingham.csv
-├── README.md
-└── requirements.txt
-
-▶️ How to Run
-
-1. Clone the repository
-2. Open the notebook in Google Colab or Jupyter Notebook
-3. Install the required libraries
-4. Run all cells
-5. Compare the model performance
 
 📈 Results
 
